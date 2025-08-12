@@ -1,0 +1,54 @@
+/* .div{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(77, 3, 145);
+    border: dashed;
+    border-radius: 10px 10px 10px 10px;
+    
+}
+.my-div{
+       height: 200px;
+    width: 200px;
+    background-color: rgb(205, 11, 43);
+    border: dashed;
+    border-radius: 10px 10px 10px 10px;
+    
+}
+.tarek{
+       height: 200px;
+    width: 200px;
+    background-color: rgb(15, 216, 119);
+    border: dashed;
+    border-radius: 10px 10px 10px 10px;
+    
+} */
+/* div{
+    background-color: brown;
+    display: run-in;
+    height: 200px;
+    width: 200px;
+} */
+h1{
+    border: solid;
+}
+h2{
+border: dotted;
+}
+h3{
+border: ridge;
+}
+h4{
+border: double;
+}
+h5{
+    border:dashed ;
+}
+h6{
+border: groove;
+}
+div{
+border:double ;
+}
+p{
+border:inset ;
+}
